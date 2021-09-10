@@ -7,7 +7,7 @@ JavaScript, React, Html, CSS(bootstrap)
 * Backend:
 Java, Python?
 * Package Management:
-Maven, npm?
+Maven, npm?, yarn?
 * Database:
 MySQL
 
